@@ -1,0 +1,193 @@
+{
+  "clinicianDetails": {
+    "nameOfClinician": "Template Clinician",
+    "licenseRole": "Taxonomy Type",
+    "appointmentBook": "ORG",
+    "serviceChief": "Template Service Chief",
+    "effectiveDateOfChange": "2025-07-26",
+    "primaryWorkLocation": "Template Clinic"
+  },
+  "workHours": {
+    "monday": {
+      "start": "08:00",
+      "end": "17:00",
+      "slots": [
+        {
+          "type": "Protected",
+          "start": "08:00",
+          "end": "08:30"
+        },
+        {
+          "type": "Intake Slot",
+          "start": "08:30",
+          "end": "09:00"
+        },
+        {
+          "type": "IC Backup",
+          "start": "09:00",
+          "end": "09:30"
+        },
+        {
+          "type": "Staff Meeting",
+          "start": "09:30",
+          "end": "10:00"
+        },
+        {
+          "type": "Offsite",
+          "start": "10:00",
+          "end": "10:30"
+        },
+        {
+          "type": "Open Appt",
+          "start": "10:30",
+          "end": "11:00"
+        },
+        {
+          "type": "CYS Open Slot",
+          "start": "11:00",
+          "end": "11:30"
+        },
+        {
+          "type": "Urgent",
+          "start": "11:30",
+          "end": "12:00"
+        },
+        {
+          "type": "Lunch",
+          "start": "12:00",
+          "end": "12:30"
+        },
+        {
+          "type": "Initial Psych Eval",
+          "start": "12:30",
+          "end": "13:00"
+        },
+        {
+          "type": "IC Intake Eval",
+          "start": "13:00",
+          "end": "13:30"
+        },
+        {
+          "type": "IC 24 HR Discharge",
+          "start": "13:30",
+          "end": "14:00"
+        },
+        {
+          "type": "In Office Busy",
+          "start": "14:00",
+          "end": "14:30"
+        },
+        {
+          "type": "General Slot",
+          "start": "14:30",
+          "end": "16:00"
+        }
+      ]
+    },
+    "tuesday": {
+      "start": "08:00",
+      "end": "17:00",
+      "slots": [
+        {
+          "type": "General Slot",
+          "start": "08:00",
+          "end": "12:00"
+        },
+        {
+          "type": "Lunch",
+          "start": "12:00",
+          "end": "12:30"
+        },
+        {
+          "type": "General Slot",
+          "start": "12:30",
+          "end": "16:00"
+        }
+      ]
+    },
+    "wednesday": {
+      "start": "08:00",
+      "end": "17:00",
+      "slots": [
+        {
+          "type": "General Slot",
+          "start": "08:00",
+          "end": "12:00"
+        },
+        {
+          "type": "Lunch",
+          "start": "12:00",
+          "end": "12:30"
+        },
+        {
+          "type": "General Slot",
+          "start": "12:30",
+          "end": "16:00"
+        }
+      ]
+    },
+    "thursday": {
+      "start": "08:00",
+      "end": "17:00",
+      "slots": [
+        {
+          "type": "General Slot",
+          "start": "08:00",
+          "end": "12:00"
+        },
+        {
+          "type": "Lunch",
+          "start": "12:00",
+          "end": "12:30"
+        },
+        {
+          "type": "General Slot",
+          "start": "12:30",
+          "end": "16:00"
+        }
+      ]
+    },
+    "pfriday": {
+      "start": "08:00",
+      "end": "17:00",
+      "slots": [
+        {
+          "type": "General Slot",
+          "start": "08:00",
+          "end": "12:00"
+        },
+        {
+          "type": "Lunch",
+          "start": "12:00",
+          "end": "12:30"
+        },
+        {
+          "type": "General Slot",
+          "start": "12:30",
+          "end": "16:00"
+        }
+      ]
+    },
+    "nfriday": {
+      "start": "08:00",
+      "end": "17:00",
+      "slots": [
+        {
+          "type": "General Slot",
+          "start": "08:00",
+          "end": "12:00"
+        },
+        {
+          "type": "Lunch",
+          "start": "12:00",
+          "end": "12:30"
+        },
+        {
+          "type": "General Slot",
+          "start": "12:30",
+          "end": "16:00"
+        }
+      ]
+    }
+  }
+}
