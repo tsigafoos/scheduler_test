@@ -1,0 +1,138 @@
+{
+  "clinicianDetails": {
+    "nameOfClinician": "Template Clinician",
+    "licenseRole": "Taxonomy Type",
+    "appointmentBook": "CYS",
+    "serviceChief": "Template Service Chief",
+    "effectiveDateOfChange": "2025-07-26",
+    "primaryWorkLocation": "Template Clinic"
+  },
+  "workHours": {
+    "monday": {
+      "start": "08:00",
+      "end": "17:00",
+      "slots": [
+        {
+          "type": "General Slot",
+          "start": "08:00",
+          "end": "12:00"
+        },
+        {
+          "type": "Lunch",
+          "start": "12:00",
+          "end": "12:30"
+        },
+        {
+          "type": "General Slot",
+          "start": "12:30",
+          "end": "16:00"
+        }
+      ]
+    },
+    "tuesday": {
+      "start": "08:00",
+      "end": "17:00",
+      "slots": [
+        {
+          "type": "General Slot",
+          "start": "08:00",
+          "end": "12:00"
+        },
+        {
+          "type": "Lunch",
+          "start": "12:00",
+          "end": "12:30"
+        },
+        {
+          "type": "General Slot",
+          "start": "12:30",
+          "end": "16:00"
+        }
+      ]
+    },
+    "wednesday": {
+      "start": "08:00",
+      "end": "17:00",
+      "slots": [
+        {
+          "type": "General Slot",
+          "start": "08:00",
+          "end": "12:00"
+        },
+        {
+          "type": "Lunch",
+          "start": "12:00",
+          "end": "12:30"
+        },
+        {
+          "type": "General Slot",
+          "start": "12:30",
+          "end": "16:00"
+        }
+      ]
+    },
+    "thursday": {
+      "start": "08:00",
+      "end": "17:00",
+      "slots": [
+        {
+          "type": "General Slot",
+          "start": "08:00",
+          "end": "12:00"
+        },
+        {
+          "type": "Lunch",
+          "start": "12:00",
+          "end": "12:30"
+        },
+        {
+          "type": "General Slot",
+          "start": "12:30",
+          "end": "16:00"
+        }
+      ]
+    },
+    "pfriday": {
+      "start": "08:00",
+      "end": "17:00",
+      "slots": [
+        {
+          "type": "General Slot",
+          "start": "08:00",
+          "end": "12:00"
+        },
+        {
+          "type": "Lunch",
+          "start": "12:00",
+          "end": "12:30"
+        },
+        {
+          "type": "General Slot",
+          "start": "12:30",
+          "end": "16:00"
+        }
+      ]
+    },
+    "nfriday": {
+      "start": "08:00",
+      "end": "17:00",
+      "slots": [
+        {
+          "type": "General Slot",
+          "start": "08:00",
+          "end": "12:00"
+        },
+        {
+          "type": "Lunch",
+          "start": "12:00",
+          "end": "12:30"
+        },
+        {
+          "type": "General Slot",
+          "start": "12:30",
+          "end": "16:00"
+        }
+      ]
+    }
+  }
+}
