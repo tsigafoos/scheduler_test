@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import scheduleTemplate from '../data/schedule_template.json';
+import Greeting from './Greeting';
 import '../index.css';
 
 const WeekViewCalendar = () => {
@@ -389,6 +390,7 @@ const WeekViewCalendar = () => {
     <div className="calendar-container">
       <div className="navbar">
         <h1 className="navbar-title">EHR Appointment Slot Scheduler</h1>
+        <Greeting />
         <div className="navbar-buttons">
           <button className="nav-button">New Schedule</button>
           <button className="nav-button">Modification of Current Schedule</button>
